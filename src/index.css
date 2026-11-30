@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, input, select, textarea, button, table, th, td {
+    font-family: 'Newsreader', Georgia, 'Times New Roman', serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'Fira Code', Consolas, monospace !important;
+  }
+}
